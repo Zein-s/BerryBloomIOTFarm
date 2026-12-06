@@ -1,8 +1,8 @@
 <script setup lang="ts">
 const contactItems = [
-  { label: 'Email', value: 'hello@berrybloom.id', href: 'mailto:hello@berrybloom.id' },
-  { label: 'Instagram', value: '@berrybloom', href: 'https://instagram.com' },
-  { label: 'WhatsApp', value: '+62 812-3456-7890', href: 'https://wa.me/6281234567890' },
+  { label: 'Email', value: 'berrybllomiotut2016@gmail.com', href: 'mailto:berrybllomiotut2016@gmail.com' },
+  { label: 'Instagram', value: '@berrybloom', href: 'https://www.instagram.com/zainurrqn/' },
+  { label: 'WhatsApp', value: '+6281914795701', href: 'https://wa.me/6281914795701' },
 ]
 </script>
 
