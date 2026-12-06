@@ -5,7 +5,7 @@ export default defineNuxtConfig({
   ssr: true,
   nitro: {
     prerender: {
-      routes: ['/', '/about', '/services', '/pricing', '/contact', '/products', '/landingpage'],
+      routes: ['/', '/about', '/services', '/pricing', '/contact', '/products'],
       crawlLinks: false
     }
   }

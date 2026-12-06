@@ -231,16 +231,6 @@ const products = [
 </template>
 
 <style scoped>
-:global(html) {
-  scroll-behavior: smooth;
-}
-
-:global(body) {
-  margin: 0;
-  font-family: 'Inter', 'Segoe UI', sans-serif;
-  background: #f3faf5;
-  color: #123127;
-}
 
 * {
   box-sizing: border-box;
@@ -706,18 +696,6 @@ img {
 }
 
 @media (max-width: 860px) {
-  .topbar,
-  .hero,
-  .about,
-  .cta-panel {
-    grid-template-columns: 1fr;
-    display: grid;
-  }
-
-  .topbar {
-    justify-content: center;
-    text-align: center;
-  }
 
   .nav {
     justify-content: center;
@@ -757,10 +735,6 @@ img {
   .page-shell {
     padding-left: 14px;
     padding-right: 14px;
-  }
-
-  .topbar {
-    padding-top: 10px;
   }
 
   .nav {

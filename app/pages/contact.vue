@@ -28,12 +28,6 @@ const contactItems = [
 </template>
 
 <style scoped>
-:global(body) {
-  margin: 0;
-  font-family: 'Inter', 'Segoe UI', sans-serif;
-  background: #f3faf5;
-  color: #123127;
-}
 
 * {
   box-sizing: border-box;
@@ -45,17 +39,6 @@ const contactItems = [
   padding: 24px 20px 80px;
 }
 
-.topbar {
-  position: sticky;
-  top: 0;
-  z-index: 20;
-  background: #f3faf5;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 24px;
-  padding: 20px 0 28px;
-}
 
 .brand-wrap {
   display: inline-flex;
@@ -153,11 +136,6 @@ const contactItems = [
 }
 
 @media (max-width: 520px) {
-  .topbar {
-    display: grid;
-    justify-content: center;
-    text-align: center;
-  }
 
   .nav {
     justify-content: center;

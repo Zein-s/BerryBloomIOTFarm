@@ -38,12 +38,6 @@ const products = [
 </template>
 
 <style scoped>
-:global(body) {
-  margin: 0;
-  font-family: 'Inter', 'Segoe UI', sans-serif;
-  background: #f3faf5;
-  color: #123127;
-}
 
 * {
   box-sizing: border-box;
@@ -60,13 +54,6 @@ img {
   padding: 24px 20px 80px;
 }
 
-.topbar {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 24px;
-  padding: 20px 0 28px;
-}
 
 .brand-wrap {
   display: inline-flex;
@@ -185,12 +172,6 @@ img {
 }
 
 @media (max-width: 860px) {
-  .topbar,
-  .hero {
-    display: grid;
-    grid-template-columns: 1fr;
-    text-align: center;
-  }
 
   .nav {
     justify-content: center;
