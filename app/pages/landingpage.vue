@@ -22,21 +22,6 @@ const metrics = [
 </script>
 
 <template>
-  <main class="page-shell">
-    <header class="topbar">
-      <div class="brand-wrap">
-        <div class="brand-mark">B</div>
-        <span>Berry Bloom</span>
-      </div>
-
-      <nav class="nav">
-        <a href="#features">Fitur</a>
-        <a href="#about">Tentang</a>
-        <a href="#contact">Kontak</a>
-      </nav>
-
-      <a href="#contact" class="btn btn-primary">Mulai proyek</a>
-    </header>
 
     <section class="hero">
       <div class="hero-copy">
@@ -139,59 +124,6 @@ const metrics = [
 img {
   max-width: 100%;
   display: block;
-}
-
-.page-shell {
-  max-width: 1200px;
-  margin: 0 auto;
-  padding: 24px 20px 80px;
-}
-
-.topbar,
-.hero,
-.features,
-.about,
-.cta-panel {
-  width: min(100%, 1120px);
-  margin: 0 auto;
-}
-
-.topbar {
-  position: sticky;
-  top: 0;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 24px;
-  padding: 20px 0 28px;
-  background: #fffaf9;
-  z-index: 20;
-}
-
-.brand-wrap {
-  display: inline-flex;
-  align-items: center;
-  gap: 10px;
-  font-weight: 700;
-  letter-spacing: 0.03em;
-}
-
-.brand-mark {
-  width: 40px;
-  height: 40px;
-  border-radius: 12px;
-  background: linear-gradient(135deg, #ff8a75, #d9577d);
-  color: #fff;
-  display: grid;
-  place-items: center;
-  font-size: 1.2rem;
-  box-shadow: 0 12px 24px rgba(217, 87, 125, 0.25);
-}
-
-.nav {
-  display: flex;
-  align-items: center;
-  gap: 24px;
 }
 
 .nav a {

@@ -8,22 +8,7 @@ const contactItems = [
 
 <template>
   <main class="contact-page">
-    <header class="topbar">
-      <NuxtLink to="/" class="brand-wrap">
-        <div class="brand-mark">B</div>
-        <span>Berry Bloom</span>
-      </NuxtLink>
 
-      <nav class="nav">
-        <NuxtLink to="/">Home</NuxtLink>
-        <NuxtLink to="/about">About</NuxtLink>
-        <NuxtLink to="/services">Services</NuxtLink>
-        <NuxtLink to="/pricing">Pricing</NuxtLink>
-        <NuxtLink to="/contact">Kontak</NuxtLink>
-      </nav>
-
-      <NuxtLink to="/contact" class="btn btn-primary">Mulai proyek</NuxtLink>
-    </header>
 
     <section class="hero-card">
       <p class="eyebrow">Hubungi kami</p>

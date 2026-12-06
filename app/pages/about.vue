@@ -7,24 +7,6 @@ const values = [
 </script>
 
 <template>
-  <main class="page-shell">
-    <header class="topbar">
-      <NuxtLink to="/" class="brand-wrap">
-        <div class="brand-mark">B</div>
-        <span>Berry Bloom</span>
-      </NuxtLink>
-
-      <nav class="nav">
-        <NuxtLink to="/">Home</NuxtLink>
-        <NuxtLink to="/about">About</NuxtLink>
-        <NuxtLink to="/services">Services</NuxtLink>
-        <NuxtLink to="/pricing">Pricing</NuxtLink>
-        <NuxtLink to="/contact">Kontak</NuxtLink>
-      </nav>
-
-      <NuxtLink to="/contact" class="btn btn-primary">Mulai proyek</NuxtLink>
-    </header>
-
     <section class="hero-card">
       <p class="eyebrow">Tentang kami</p>
       <h1>Branding yang terasa premium, sekaligus mudah dipahami.</h1>
@@ -40,7 +22,6 @@ const values = [
         </div>
       </div>
     </section>
-  </main>
 </template>
 
 <style scoped>
@@ -53,50 +34,6 @@ const values = [
 
 * { box-sizing: border-box; }
 
-.page-shell {
-  max-width: 1100px;
-  margin: 0 auto;
-  padding: 24px 20px 80px;
-}
-
-.topbar {
-  position: sticky;
-  top: 0;
-  z-index: 20;
-  background: #f3faf5;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 24px;
-  padding: 20px 0 28px;
-}
-
-.brand-wrap {
-  display: inline-flex;
-  align-items: center;
-  gap: 10px;
-  letter-spacing: 0.03em;
-  color: #1d1b1a;
-  text-decoration: none;
-  font-weight: 700;
-}
-
-.brand-mark {
-  width: 40px;
-  height: 40px;
-  border-radius: 12px;
-  background: linear-gradient(135deg, #1bbf8a, #0d8f60);
-  color: #fff;
-  display: grid;
-  place-items: center;
-}
-
-.nav {
-  display: flex;
-  align-items: center;
-  gap: 24px;
-  flex-wrap: wrap;
-}
 
 .nav a {
   color: #214f41;
