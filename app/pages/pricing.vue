@@ -66,7 +66,9 @@ const plans = [
   color: #123127;
 }
 
-* { box-sizing: border-box; }
+* {
+  box-sizing: border-box;
+}
 
 .page-shell {
   max-width: 1100px;
@@ -94,6 +96,7 @@ const plans = [
   color: #1d1b1a;
   text-decoration: none;
   font-weight: 700;
+  flex-shrink: 0;
 }
 
 .brand-mark {
@@ -124,6 +127,7 @@ const plans = [
   border: 1px solid rgba(20, 96, 72, 0.08);
   border-radius: 32px;
   padding: 48px 32px;
+  box-shadow: 0 24px 80px rgba(18, 83, 62, 0.06);
 }
 
 .eyebrow {
@@ -185,13 +189,18 @@ const plans = [
   display: inline-flex;
   justify-content: center;
   align-items: center;
-  width: 100%;
-  padding: 14px 20px;
+  padding: 12px 22px;
   border-radius: 999px;
   background: linear-gradient(135deg, #18b57d, #0f8b63);
   color: white;
   text-decoration: none;
   font-weight: 700;
+  flex-shrink: 0;
+}
+
+.plan-card .btn {
+  width: 100%;
+  padding: 14px 20px;
 }
 
 @media (max-width: 640px) {
